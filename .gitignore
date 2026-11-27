@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output (build_installer.bat puts its work files in %LOCALAPPDATA%\MatrixDeckBuild,
+# but a manual PyInstaller run would put them here)
+build/
+dist/
+*.spec
+installer/Output/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

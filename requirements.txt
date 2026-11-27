@@ -1,0 +1,10 @@
+numpy>=1.24
+psutil>=5.9
+pyserial>=3.5
+hidapi>=0.14
+pystray>=0.19
+Pillow>=10.0
+pywin32>=306; sys_platform == "win32"
+pycaw>=20230407; sys_platform == "win32"
+comtypes>=1.2; sys_platform == "win32"
+PyAudioWPatch>=0.2.12; sys_platform == "win32"
